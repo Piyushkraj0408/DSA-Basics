@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0066-plus-one) |
 | [0096-unique-binary-search-trees](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0189-rotate-array) |
 ## Recursion
