@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0219-contains-duplicate-ii) |
+| [0389-find-the-difference](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0389-find-the-difference) |
 | [0508-most-frequent-subtree-sum](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0508-most-frequent-subtree-sum) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0904-fruit-into-baskets](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0904-fruit-into-baskets) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0435-non-overlapping-intervals) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Two Pointers
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0022-generate-parentheses) |
 | [0257-binary-tree-paths](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0257-binary-tree-paths) |
+| [0389-find-the-difference](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0389-find-the-difference) |
 | [0606-construct-string-from-binary-tree](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0606-construct-string-from-binary-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/1208-get-equal-substrings-within-budget) |
@@ -450,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/Piyushkraj0408/DSA-Basics/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
